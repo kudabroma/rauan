@@ -26,7 +26,7 @@ function Section({ id, title, children }: { id: string; title: string; children:
   return (
     <section id={id} className="scroll-mt-20 py-12 sm:py-14">
       <Reveal>
-        <h2 className="mb-6 font-serif text-3xl leading-tight">{title}</h2>
+        <h2 className="mb-6 text-[28px] font-semibold leading-tight tracking-[-0.01em] sm:text-[32px]">{title}</h2>
         {children}
       </Reveal>
     </section>
@@ -82,7 +82,7 @@ function ProjectCard({ p, lang, large, wide }: { p: Project; lang: Lang; large?:
       </div>
       <div className="flex flex-1 flex-col gap-3 px-1 pb-1">
         <div className="flex items-start justify-between gap-3">
-          <h3 className={`font-serif leading-tight ${large ? "text-3xl" : "text-2xl"}`}>{p.name}</h3>
+          <h3 className={`font-semibold leading-tight tracking-[-0.01em] ${large ? "text-2xl" : "text-xl"}`}>{p.name}</h3>
           <span className="mt-1 text-muted transition-colors group-hover:text-accent dark:text-night-muted">
             <Arrow />
           </span>
@@ -161,7 +161,7 @@ export default function Home() {
     <>
       <header className="sticky top-0 z-20 border-b border-line/70 bg-paper/75 backdrop-blur-md dark:border-night-line/70 dark:bg-night/75">
         <div className="mx-auto flex h-14 max-w-4xl items-center justify-between px-5">
-          <a href="#top" className="font-serif text-2xl transition-colors hover:text-accent">
+          <a href="#top" className="text-xl font-bold tracking-[-0.02em] transition-colors hover:text-accent">
             Rauan
           </a>
           <div className="flex items-center gap-1 sm:gap-5">
@@ -195,9 +195,9 @@ export default function Home() {
               </span>
               {c.status}
             </span>
-            <h1 className="mt-6 font-serif text-[44px] leading-[1.05] tracking-tight sm:text-[56px]">Rauan Kudabay</h1>
+            <h1 className="mt-6 text-[40px] font-semibold leading-[1.1] tracking-[-0.02em] sm:text-[52px]">Rauan Kudabay</h1>
             <p className="mt-2 text-lg">{c.role}</p>
-            <p className="mt-4 max-w-[640px] text-[17px] leading-relaxed text-muted dark:text-night-muted">{c.intro}</p>
+            <p className="mt-4 max-w-[640px] text-[17px] leading-[1.7] text-muted dark:text-night-muted">{c.intro}</p>
             <div className="mt-7 flex flex-wrap gap-3">
               <a
                 href="#contact"
@@ -236,7 +236,7 @@ export default function Home() {
         </section>
 
         <Section id="about" title={c.aboutTitle}>
-          <p className="max-w-[640px] text-[17px] leading-[1.75]">{c.about}</p>
+          <p className="max-w-[640px] text-[17px] leading-[1.7]">{c.about}</p>
         </Section>
 
         <Section id="projects" title={c.projectsTitle}>
@@ -254,7 +254,7 @@ export default function Home() {
               <li key={e.title} className="relative pb-8 last:pb-0">
                 <span className="absolute -left-[29px] top-1.5 h-2.5 w-2.5 rounded-full border-2 border-paper bg-accent dark:border-night" />
                 <p className="font-mono text-xs text-muted dark:text-night-muted">{e.period}</p>
-                <h3 className="mt-1 font-serif text-2xl">{e.title}</h3>
+                <h3 className="mt-1 text-xl font-semibold">{e.title}</h3>
                 <p className="text-sm text-muted dark:text-night-muted">{e.role}</p>
                 {e.desc && <p className="mt-2 leading-relaxed">{e.desc}</p>}
               </li>
