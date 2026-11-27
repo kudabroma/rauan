@@ -51,6 +51,10 @@ export const projects: Project[] = [
 export const t = {
   en: {
     nav: { about: "About", projects: "Projects", experience: "Experience", contact: "Contact" },
+    status: "Open to internships",
+    currently: { title: "Currently", building: "Building", learning: "Learning", based: "Based in", city: "Astana" },
+    // TODO: replace with the real internship dates.
+    expPeriod: "YYYY – YYYY",
     role: "AI-assisted developer",
     city: "Astana, Kazakhstan",
     intro: "I turn ideas into working products, fast, with AI as my pair programmer.",
@@ -92,6 +96,10 @@ export const t = {
   },
   ru: {
     nav: { about: "Обо мне", projects: "Проекты", experience: "Опыт", contact: "Контакты" },
+    status: "Открыт к стажировкам",
+    currently: { title: "Сейчас", building: "Делаю", learning: "Изучаю", based: "Живу в", city: "Астане" },
+    // TODO: replace with the real internship dates.
+    expPeriod: "YYYY – YYYY",
     role: "AI-assisted разработчик",
     city: "Астана, Казахстан",
     intro: "Превращаю идеи в работающие продукты быстро, с AI в роли напарника по коду.",

@@ -1,5 +1,31 @@
 @import "tailwindcss";
 @custom-variant dark (&:where(.dark, .dark *));
 
+@theme {
+  --color-paper: #FAF8F5;
+  --color-ink: #1A1A1A;
+  --color-muted: #6B6B6B;
+  --color-line: #E8E4DE;
+  --color-card: #F4F1EC;
+  --color-accent: #E8590C;
+  --color-night: #161514;
+  --color-night-card: #1E1C1A;
+  --color-night-line: #2E2B28;
+  --color-night-muted: #9A958F;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-serif-face), Georgia, serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+}
+
 html { scroll-behavior: smooth; }
-body { -webkit-font-smoothing: antialiased; }
+body {
+  -webkit-font-smoothing: antialiased;
+  background-color: var(--color-paper);
+  background-image: radial-gradient(rgba(26, 26, 26, 0.07) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+.dark body {
+  background-color: var(--color-night);
+  background-image: radial-gradient(rgba(250, 248, 245, 0.05) 1px, transparent 1px);
+}
+::selection { background: var(--color-accent); color: #fff; }
